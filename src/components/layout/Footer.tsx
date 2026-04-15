@@ -77,9 +77,11 @@ export function Footer() {
                   030 4922267
                 </a>
               </li>
-              <li className="flex items-center gap-2 text-sm text-muted-foreground">
-                <Mail className="w-4 h-4 text-electric-amber shrink-0" />
-                info@proplesch-elektro.de
+              <li>
+                <a href="mailto:info@proplesch-elektro.de" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-electric-amber transition-colors">
+                  <Mail className="w-4 h-4 text-electric-amber shrink-0" />
+                  info@proplesch-elektro.de
+                </a>
               </li>
             </ul>
           </div>

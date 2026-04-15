@@ -6,7 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 const Impressum = () => (
   <div className="min-h-screen" style={{ backgroundColor: "#0A0A0F" }}>
     <Navbar />
-    <main className="max-w-3xl mx-auto px-4 pt-32 pb-24 text-foreground">
+    <main id="main-content" className="max-w-3xl mx-auto px-4 pt-32 pb-24 text-foreground">
       <h1 className="text-3xl font-black mb-8">Impressum</h1>
 
       <div className="space-y-6 text-muted-foreground leading-relaxed">

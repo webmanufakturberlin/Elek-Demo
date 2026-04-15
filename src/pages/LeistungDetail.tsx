@@ -73,7 +73,7 @@ export default function LeistungDetail() {
     <div className="min-h-screen flex flex-col" style={{ backgroundColor: "#0A0A0F" }}>
       <Navbar />
       
-      <main className="flex-1 pt-32 pb-24 relative">
+      <main id="main-content" className="flex-1 pt-32 pb-24 relative">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <Link to="/#leistungen" className="inline-flex items-center gap-2 text-muted-foreground hover:text-electric-amber transition-colors mb-12">
             <ArrowLeft className="w-4 h-4" />

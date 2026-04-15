@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Phone } from "lucide-react";
 import { SparklesText } from "@/components/effects/SparklesText";
 import { ShimmerButton } from "@/components/effects/ShimmerButton";
 import DataGridHero from "@/components/ui/data-grid-hero";
@@ -66,13 +66,11 @@ export function Hero() {
             Jetzt kostenlos anfragen →
           </ShimmerButton>
           <a
-            href="#leistungen"
-            className="inline-flex items-center justify-center px-8 py-4 rounded-lg text-sm font-semibold border border-white/20 text-foreground hover:bg-white/5 transition-all"
-            style={{
-              borderImage: "linear-gradient(90deg, hsl(var(--electric-blue)), hsl(var(--electric-cyan))) 1",
-            }}
+            href="tel:03049222267"
+            className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg text-sm font-semibold border border-white/20 text-foreground hover:bg-white/5 transition-all focus-visible:ring-2 focus-visible:ring-electric-amber"
           >
-            Unsere Leistungen entdecken
+            <Phone className="w-4 h-4" />
+            030 4922267 anrufen
           </a>
         </motion.div>
       </div>
